@@ -15,9 +15,9 @@ services:
     container_name: ${MCP_CONTAINER_NAME:-mcp-bsl-rlm}
     restart: unless-stopped
 
-    mem_limit: ${CONTAINER_MEMORY:-7g}
-    # Total (RAM+swap) ceiling. 9g => ~2g swap cushion for BSL LS bursts.
-    memswap_limit: ${CONTAINER_MEMSWAP:-9g}
+    mem_limit: ${CONTAINER_MEMORY:-9g}
+    # Total (RAM+swap) ceiling. 11g => ~2g swap cushion for BSL LS bursts.
+    memswap_limit: ${CONTAINER_MEMSWAP:-11g}
     cpus: ${CONTAINER_CPUS:-16}
 
     environment:
